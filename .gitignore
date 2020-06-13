@@ -1,0 +1,7 @@
+# dependencies
+vendor
+/vendor
+.
+
+/content
+/.content
