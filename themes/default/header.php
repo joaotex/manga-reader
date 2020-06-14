@@ -56,7 +56,11 @@ jQuery(document).ready(function(){
 	
 			<?php fr_dropdown_comics(); ?>
 			<?php fr_dropdown_chapters(); ?>			
-	<div class="clearer"></div>	
+	<div class="clearer">
+		<a href="login/login.html">
+			<h2> Login </h2>
+		</a >		
+	</div>	
 </div>
 
 
